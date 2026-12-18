@@ -1,0 +1,1 @@
+"""Evidence Assistant application package."""
